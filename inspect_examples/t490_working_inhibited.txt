@@ -1,0 +1,70 @@
+Vin voltage: 9.125 V
+Temperature: 36 degC
+Pin: 7.0 W
+Rail A:
+  Vout: 0 SVID units
+  Iout: 0.5 A
+  Pout: 0.0 W
+  Operation mode: 'b10000000 normal on
+  Last Fault Block: 0x0
+  MFR_VOUT_MAX: 255
+  STATUS_VOUT: 0x20
+  STATUS_IOUT: 0x0
+Rail B:
+  Vout: 0 SVID units
+  Iout: 0.25 A
+  Pout: 0.0 W
+  Operation mode: 'b10000000 normal on
+  Last Fault Block: 0x0
+  MFR_VOUT_MAX: 255
+  STATUS_VOUT: 0x20
+  STATUS_IOUT: 0x0
+Rail C:
+  Vout: 161 SVID units
+  Iout: 0.5 A
+  Pout: 0.0 W
+  Operation mode: 'b10000000 normal on
+  Last Fault Block: 0x0
+  MFR_VOUT_MAX: 255
+  STATUS_VOUT: 0x20
+  STATUS_IOUT: 0x0
+Picks:
+              Current of phase 1 : 15
+              Current of phase 2 : 15
+              Current of phase 3 : 15
+              Current of phase 4 : 49
+              Current of phase 5 : 15
+              Current of phase 6 : 17
+                   Input voltage : 49
+                   VFB of Rail A : 18
+                 VDIFF of Rail A : 7
+                   IMONA voltage : 6
+    PMBus address (ADDR voltage) : 6
+                   VFB of Rail B : 23
+                 VDIFF of Rail B : 7
+                   IMONB voltage : 6
+                    PSYS voltage : 20
+                   VFB of Rail C : 16
+                 VDIFF of Rail C : 16
+                   IMONC voltage : 17
+                    Temp voltage : 42
+          Bias on time of Rail A : 12
+           Present VID of Rail A : 0
+  VID + offset in SVID of Rail A : 0
+               Vo_comp of Rail A : 56
+          Bias on time of Rail B : 12
+           Present VID of Rail B : 0
+  VID + offset in SVID of Rail B : 0
+               Vo_comp of Rail B : 56
+          Bias on time of Rail C : 12
+           Present VID of Rail C : 18
+  VID + offset in SVID of Rail C : 0
+               Vo_comp of Rail C : 10
+Sync result of the analog temp fault signal: 0
+VIN_ON: 4.75 V
+VIN_OFF: 4.25 V
+VIN_OV_FAULT_LIMIT: 16.0 V
+VIN_UV_WARNING_LIMIT: 4.5 V
+STATUS_INPUT: 0x0
+MFR_PHASE_CFG: 0xe9
+T_DX_DROPPH_V_LOWFS: 0xae64
