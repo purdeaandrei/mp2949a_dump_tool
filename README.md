@@ -14,7 +14,7 @@ Feel free to contribute example dumps from other devices, or a programming scrip
 On linux you may need to:
 `modprobe i2c-dev`
 
-The you can run the following to find you i2c adapter:
+Then you can run the following to find you i2c adapter:
 `sudo i2cdetect -l`
 
 In my case I'm using a Rapsberry Pi Pico with the following firmware:
